@@ -1,0 +1,13 @@
+ID,descripcion,capacidad_ml,color,stock_actual,stock_minimo,precio_unitario,createdAt,createdBy,modifiedAt,modifiedBy
+CL-VINO-BOR-750-V,"Botella Vino Bordelesa",750,Verde,2500.00,500.00,0.85,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-VINO-BOR-750-T,"Botella Vino Bordelesa",750,Transparente,1200.00,400.00,0.82,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-VINO-BUR-750-V,"Botella Vino Borgoña",750,Verde,1800.00,500.00,0.90,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-CERV-LN-330-A,"Botella Cerveza Long Neck",330,Ámbar,8000.00,2000.00,0.35,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-CERV-ST-500-A,"Botella Cerveza Stout",500,Ámbar,4500.00,1000.00,0.48,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-LIC-PIS-750-T,"Botella Pisco Chileno",750,Transparente,3000.00,600.00,1.10,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-LIC-PIS-1000-T,"Botella Pisco XL",1000,Transparente,1500.00,300.00,1.45,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-ESP-CHA-750-V,"Botella Espumante Champañera",750,Verde,900.00,200.00,1.25,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-ACE-OLI-250-V,"Botella Aceite de Oliva",250,Verde,2200.00,500.00,0.55,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-ACE-OLI-500-V,"Botella Aceite de Oliva",500,Verde,1900.00,400.00,0.75,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-AGU-MIN-330-T,"Botella Agua Mineral Gourmet",330,Transparente,5000.00,1500.00,0.28,2026-02-16T10:00:00Z,admin,2026-02-16T10:00:00Z,admin
+CL-AGU-MIN-750-T,"Botella Agua Mineral Vidrio",750,Transparente,3200.00,800.00,0.45,2026-02-

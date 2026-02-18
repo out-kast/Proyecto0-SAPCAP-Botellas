@@ -1,0 +1,5 @@
+ID,nombre,contacto,email,telefono,createdAt,createdBy,modifiedAt,modifiedBy
+56f08764-16e5-4f35-9831-50798e82110c,"Cristalerías del Maule","Roberto Troncoso",rtroncoso@cristalmaule.cl,+56712233445,2026-02-16T09:00:00Z,admin,2026-02-16T09:00:00Z,admin
+a76892e2-9b5b-481d-937b-912781a7629d,"Envases Industriales Santiago","Marcela Paz",ventas@envasessantiago.cl,+56228899001,2026-02-16T09:00:00Z,admin,2026-02-16T09:00:00Z,admin
+3e2d1c0b-4a59-4f38-8c1d-1234567890ab,"Vidrios del Biobío","Ignacio Silva",isilva@vidriosbiobio.cl,+56412556677,2026-02-16T09:00:00Z,admin,2026-02-16T09:00:00Z,admin
+d9e8f7a6-b5c4-4321-8877-998877665544,"Distribuidora de Envases Norte","Claudia Rojas",crojas@envasesnorte.cl,+56552334455,2026-02-16T09:00:00Z,admin,2026-02-16T09:00:00Z,admin
